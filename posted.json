@@ -1,6 +1,7 @@
 {
   "posted": [
-    "p001"
+    "p001",
+    "p002"
   ],
   "history": [
     {
@@ -207,6 +208,16 @@
       "id": "p001",
       "topic": "Xerox AltaLink B81 Series A3 black and white multifunction printer",
       "at": "2026-12-07 05:44 UTC",
+      "results": {
+        "telegram": "ok",
+        "facebook": "ok",
+        "instagram": "ok"
+      }
+    },
+    {
+      "id": "p002",
+      "topic": "Xerox AltaLink C81 Series A3 colour multifunction printer",
+      "at": "2026-12-09 18:13 UTC",
       "results": {
         "telegram": "ok",
         "facebook": "ok",
