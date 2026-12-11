@@ -1,7 +1,8 @@
 {
   "posted": [
     "p001",
-    "p002"
+    "p002",
+    "p004"
   ],
   "history": [
     {
@@ -218,6 +219,16 @@
       "id": "p002",
       "topic": "Xerox AltaLink C81 Series A3 colour multifunction printer",
       "at": "2026-12-09 18:13 UTC",
+      "results": {
+        "telegram": "ok",
+        "facebook": "ok",
+        "instagram": "ok"
+      }
+    },
+    {
+      "id": "p004",
+      "topic": "Canon imageRUNNER ADVANCE 47 Series A3 monochrome multifunction printer",
+      "at": "2026-12-11 21:13 UTC",
       "results": {
         "telegram": "ok",
         "facebook": "ok",
