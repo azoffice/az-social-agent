@@ -6,7 +6,8 @@
     "p005",
     "p006",
     "p007",
-    "p010"
+    "p010",
+    "p011"
   ],
   "history": [
     {
@@ -273,6 +274,16 @@
       "id": "p010",
       "topic": "Canon imageRUNNER ADVANCE C5635 C5640 C5650 C5660 colour copier",
       "at": "2026-12-18 10:43 UTC",
+      "results": {
+        "telegram": "ok",
+        "facebook": "ok",
+        "instagram": "ok"
+      }
+    },
+    {
+      "id": "p011",
+      "topic": "Xerox AltaLink B8000 Series A3 black and white multifunction printer",
+      "at": "2026-12-20 10:19 UTC",
       "results": {
         "telegram": "ok",
         "facebook": "ok",
