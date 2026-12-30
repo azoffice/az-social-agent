@@ -2,7 +2,8 @@
   "posted": [
     "p001",
     "p002",
-    "p004"
+    "p004",
+    "p005"
   ],
   "history": [
     {
@@ -329,6 +330,16 @@
       "id": "p004",
       "topic": "Canon imageRUNNER ADVANCE 47 Series A3 monochrome multifunction printer",
       "at": "2026-12-28 13:34 UTC",
+      "results": {
+        "telegram": "ok",
+        "facebook": "ok",
+        "instagram": "ok"
+      }
+    },
+    {
+      "id": "p005",
+      "topic": "Canon imageRUNNER ADVANCE 45 Series A3 monochrome multifunction printer",
+      "at": "2026-12-30 12:07 UTC",
       "results": {
         "telegram": "ok",
         "facebook": "ok",
